@@ -36,9 +36,13 @@ Cada ouvido recebe um tom, durante 33 minutos. O 33 é o número sagrado escolhi
 | Do começo ao fim | 356,05 Hz | 352,57 Hz | 3,5 Hz, delta |
 | A partir do minuto 6, indo e voltando | 201,00 Hz | 205,17 Hz | 4,2 Hz, theta |
 
-A sessão tem oito passos, que começam nos minutos 0, 2, 6, 10, 14, 18, 23 e 28. No modo 8D, opcional, o som dá uma volta a cada 8 segundos: muda só o volume de cada ouvido, e os tons não se misturam.
+A sessão tem oito passos, que começam nos minutos 0, 2, 6, 10, 14, 18, 23 e 28; o último, "A realidade se projeta", está na Figura 3. No modo 8D, opcional, o som dá uma volta a cada 8 segundos: muda só o volume de cada ouvido, e os tons não se misturam.
 
 "Delta" e "theta" são nomes de faixas de frequência, não uma promessa do que acontece no cérebro de quem ouve.
+
+<p align="center"><img src="imagens/ultimo-estagio.jpg" alt="Cena 3D do último passo: uma figura humana sentada em meditação projeta um feixe da testa até uma esfera, onde se formam uma cidade, árvores, montanhas e o sol" width="100%"></p>
+
+<p align="center"><sub><b>Figura 3.</b> Último passo da jornada em 3D, a partir do minuto 28: a cena imaginada ganha forma. É uma ilustração.</sub></p>
 
 ## 3. Evidências
 
