@@ -1,5 +1,5 @@
 O cérebro de docs/banner.svg é um desenho modificado, feito a partir da superfície cortical
-fsaverage5 do FreeSurfer (via nilearn 0.11.1). Linhas, cores e luz foram acrescentadas.
+fsaverage5 do FreeSurfer (via nilearn 0.11.1). Cerebelo, tronco, linhas, cores e luz foram acrescentados.
 Não é o dado original. A licença abaixo vale para essa parte.
 
 All or portions of this licensed product (such portions are the "Software") have been obtained
