@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="SyncMIND Program Meditation, v.1 em desenvolvimento: o ícone do programa e um cérebro em 3D girando entre duas ondas de som" width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="SyncMIND Program Meditation, v.1 em desenvolvimento: o ícone e o cérebro digital do programa girando em 3D, com um hemisfério salmão e o outro azul, entre duas ondas de som" width="100%"></p>
 
 <p align="center"><strong>Um programa de meditação para manter a intenção no que você quer e, na hora certa, soltar.</strong><br>
 v.1 em desenvolvimento · estudo de projeto pessoal · código fechado · fones estéreo obrigatórios</p>
@@ -8,24 +8,27 @@ v.1 em desenvolvimento · estudo de projeto pessoal · código fechado · fones 
 
 O SyncMIND junta, em uma tela só, um áudio de **33 minutos** com um tom em cada ouvido, um cérebro em 3D e uma prática guiada para escolher um desejo. Este repositório é só a apresentação: o código e o áudio não estão aqui.
 
-**Nesta página:** [As três fases](#as-três-fases) · [Soltar](#soltar) · [Módulos](#módulos) · [Fórmulas](#fórmulas) · [Estudos](#estudos) · [Fones](#fones)
+**Nesta página:** [As três fases](#as-três-fases) · [Da meditação à ação](#da-meditação-à-ação) · [Módulos](#módulos) · [Fórmulas](#fórmulas) · [Estudos](#estudos) · [Fones](#fones)
 
 ## As três fases
 
-1. **Mentalização.** Escolher o desejo, escrever no presente e ver a cena.
-2. **Manifestação.** Segurar para a cena se formar. Completa, soltar para o universo.
-3. **Materialização.** Dar o primeiro passo na vida real.
-
 <p align="center"><picture>
-  <source media="(max-width: 640px)" srcset="docs/fluxograma-celular.svg">
-  <img src="docs/fluxograma.svg" alt="Fluxograma. Mentalização: prepare, respire, escreva, veja a cena. Manifestação: segure até a cena se completar, solte, entregue. Materialização: preveja o que trava, escolha um passo, ouça, aja. Repita todo dia." width="100%">
+  <source media="(max-width: 640px)" srcset="docs/fases-celular.svg">
+  <img src="docs/fases.svg" alt="As três fases, animadas. Mentalização: a pessoa medita de fones, respira em 4 e 6 segundos e vê a cena que escreveu, “Eu já vivo com dinheiro”. Manifestação: ela segura até a cena se formar, solta, e a cena sobe e vira estrelas. Materialização: ela anota os gastos e separa um valor hoje. Repita todo dia." width="100%">
 </picture></p>
 
-## Soltar
+**O desejo não fica preso na mão.** Quando a cena se completa, o programa pede: *agora solte*. Ela sobe, vira pontos de luz e se entrega ao universo. O que fica com a pessoa é o passo de hoje.
 
-**O desejo não fica preso na mão.** Enquanto a pessoa segura o botão, a cena se desenha. Quando ela se completa, o programa pede: *agora solte*. A cena sobe, vira pontos de luz e se entrega ao universo. O que fica com a pessoa é o passo de hoje.
+## Da meditação à ação
 
-<p align="center"><img src="docs/soltar.svg" alt="Animação: a pessoa segura, a cena do dinheiro se forma, ela solta e a cena sobe e vira estrelas" width="100%"></p>
+Cada elo diz o que tem apoio de estudo e o que é prática ou fé. Os números são os da lista de [estudos](#estudos).
+
+<p align="center"><picture>
+  <source media="(max-width: 640px)" srcset="docs/caminho-celular.svg">
+  <img src="docs/caminho.svg" alt="Seis elos. Respirar e focar, estudos 4 e 5. Repetir, estudos 14 a 18. Mentalizar e soltar, estudos 6 e 19, mais fé. Plano se… então, estudo 8. Agir, estudo 20. Materializar: pode vir ou não, fé de cada um." width="100%">
+</picture></p>
+
+Os estudos são sobre cada elo separado. **Nenhum testou o caminho inteiro nem o SyncMIND.**
 
 ## Módulos
 
@@ -69,7 +72,7 @@ O último passo vai até 33:00. O 33 é o número sagrado escolhido pelo autor: 
 
 ## Fórmulas
 
-Cada quadro separa o que é **física**, o que é **imagem** (uma comparação, não uma prova) e o que é só **lembrete** do programa. Nenhuma delas prova a lei da atração.
+Cada quadro separa o que é **física**, **modelo** ou **estudo**, o que é **imagem** (uma comparação, não uma prova) e o que é só **lembrete** do programa. Nenhuma delas prova a lei da atração.
 
 <p align="center">
   <img src="docs/formula-batida.svg" alt="Batida: a frequência ouvida é a diferença entre os dois tons, cerca de 3,5 Hz" width="405">
@@ -78,18 +81,13 @@ Cada quadro separa o que é **física**, o que é **imagem** (uma comparação, 
   <img src="docs/formula-zenao.svg" alt="Efeito Zenão: quanto mais medições, menor a chance de o sistema mudar" width="405">
   <img src="docs/formula-soltar.svg" alt="Soltar: com força total zero, a velocidade é constante" width="405">
   <img src="docs/formula-programa.svg" alt="Lembrete do programa: clareza vezes emoção vezes repetição vezes ação" width="405">
-</p>
-
-<details>
-<summary><b>Mais quatro: áudio 8D, ressonância, luz e força</b></summary>
-<br>
-<p align="center">
+  <img src="docs/formula-neuroplasticidade.svg" alt="Neuroplasticidade: na regra de Hebb, a ligação entre dois neurônios ativos juntos engrossa a cada repetição" width="405">
+  <img src="docs/formula-habito.svg" alt="Hábito: a automaticidade sobe e se estabiliza, entre 18 e 254 dias conforme a pessoa" width="405">
   <img src="docs/formula-audio-8d.svg" alt="Áudio 8D: o volume de cada ouvido oscila entre 50% e 100% a cada 8 segundos" width="405">
   <img src="docs/formula-ressonancia.svg" alt="Ressonância: a oscilação cresce perto da frequência natural" width="405">
   <img src="docs/formula-luz.svg" alt="Luz que se espalha: a intensidade cai com o quadrado da distância" width="405">
   <img src="docs/formula-passo.svg" alt="Força e trabalho: força é massa vezes aceleração, trabalho é força vezes distância" width="405">
 </p>
-</details>
 
 <details>
 <summary><b>De onde vem cada fórmula</b></summary>
@@ -102,6 +100,8 @@ Cada quadro separa o que é **física**, o que é **imagem** (uma comparação, 
 | Superposição | $\lvert\psi\rangle = \alpha\lvert 0\rangle + \beta\lvert 1\rangle$, com $\lvert\alpha\rvert^2 + \lvert\beta\rvert^2 = 1$ | No desenho, 75% e 25% antes da medida. Depois, 100% e 0%. |
 | Zenão | $P_n = \tfrac{1}{2}\left[1 - \cos^n(\pi/n)\right]$ | A conta do experimento de 1990, com 1 a 64 medições no mesmo tempo [11]. |
 | Soltar | $\sum F = 0 \Rightarrow v$ constante | Primeira lei de Newton. |
+| Neuroplasticidade | $\Delta w = \eta \cdot x \cdot y$ | Regra de Hebb na forma mais simples: $w$ é a força da ligação, $x$ e $y$ a atividade dos dois neurônios, $\eta$ o ritmo de aprendizado [13]. |
+| Hábito | $A(t) = a - b\,e^{-ct}$ | Forma usual de uma curva que sobe e se estabiliza. As duas do desenho são ilustrações: chegam a 95% do teto em 18 e em 254 dias [20]. |
 | Áudio 8D | $g = 0{,}75 \pm 0{,}25 \cdot \text{sen}(2\pi t/8)$ | Volume de cada ouvido no giro deitado. |
 | Ressonância | $A = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + (\gamma\omega)^2}}$ | Oscilador forçado com atrito. Para o corpo, é um modelo simplificado. |
 | Luz | $I = P/4\pi r^2$ | Fonte que brilha igual para todos os lados. |
@@ -133,6 +133,15 @@ O que existe de pesquisa por trás de cada parte, com o limite de cada uma. **Ne
 | [10] [Misra e Sudarshan, 1977](https://doi.org/10.1063/1.523304) | Deram nome ao paradoxo de Zenão na teoria quântica. | Trabalho teórico, sobre partículas instáveis. |
 | [11] [Itano e outros, 1990](https://doi.org/10.1103/PhysRevA.41.2295) | Medir íons muitas vezes freou a mudança de estado, como a conta previa. | Vale para cerca de 5.000 íons em laboratório, não para pensamentos. |
 | [12] [McDonnell, 1983](https://archive.org/details/CIA-RDP96-00788R001700210016-5) | Relatório do Exército dos EUA sobre o método Gateway, do Instituto Monroe. Achou a ideia plausível. | É fonte histórica: a opinião de um oficial, sem experimento controlado. |
+| **Neuroplasticidade e hábito** | | |
+| [13] [Hebb, 1949](https://doi.org/10.4324/9781410612403) | Propôs que neurônios ativos juntos reforçam a ligação entre si. | É um livro de teoria. A fórmula do quadro é uma simplificação feita depois. |
+| [14] [Pascual-Leone e outros, 1995](https://doi.org/10.1152/jn.1995.74.3.1037) | Em 5 dias de treino de piano, a área do cérebro ligada aos dedos cresceu. Quem só treinou na mente também melhorou. | Treino de 2 horas por dia, de um movimento dos dedos. Não trata de desejos. |
+| [15] [Maguire e outros, 2000](https://doi.org/10.1073/pnas.070039597) | Taxistas de Londres tinham a parte de trás do hipocampo maior, e mais ainda com mais anos de profissão. | É comparação entre grupos: não prova a causa. Outra parte do hipocampo era menor. |
+| [16] [Draganski e outros, 2004](https://doi.org/10.1038/427311a) | Aprender malabarismo aumentou a massa cinzenta em uma área ligada ao movimento visual. | Grupo pequeno, e o aumento recuou quando o treino parou. |
+| [17] [Hölzel e outros, 2011](https://doi.org/10.1016/j.pscychresns.2010.08.006) | Depois de 8 semanas de atenção plena, a massa cinzenta aumentou em algumas regiões. | Só 16 pessoas meditaram, e o estudo [18] não repetiu o resultado. |
+| [18] [Kral e outros, 2022](https://doi.org/10.1126/sciadv.abk3316) | **O contraponto:** em dois ensaios com 218 pessoas, não apareceu sinal de que as mesmas 8 semanas mudem a estrutura do cérebro. | Mede só a estrutura e só um curso de 8 semanas. |
+| [19] [Driskell e outros, 1994](https://doi.org/10.1037/0021-9010.79.4.481) | Somando vários estudos, ensaiar na mente melhorou o desempenho. | Depende da tarefa, da duração do ensaio e do tempo até a prática. |
+| [20] [Lally e outros, 2010](https://doi.org/10.1002/ejsp.674) | Repetir um gesto todo dia, no mesmo contexto, foi deixando-o automático. Falhar um dia não atrapalhou. | De 18 a 254 dias, conforme a pessoa; o estudo durou 12 semanas, então os prazos longos são projeção. O modelo se ajustou bem a 39 dos 82 analisados. |
 
 Os estudos [6], [7] e [8] apontam para o mesmo lado: a cena bonita sozinha não basta. Por isso o programa termina perguntando o que pode travar e qual é o passo de hoje.
 
@@ -152,6 +161,14 @@ Os estudos [6], [7] e [8] apontam para o mesmo lado: a cena bonita sozinha não 
 10. Misra, B., Sudarshan, E. C. G. (1977). The Zeno's paradox in quantum theory. *Journal of Mathematical Physics*, 18(4), 756–763.
 11. Itano, W. M., Heinzen, D. J., Bollinger, J. J., Wineland, D. J. (1990). Quantum Zeno effect. *Physical Review A*, 41(5), 2295–2300.
 12. McDonnell, W. M. (1983). Analysis and Assessment of Gateway Process. US Army Operational Group. Documento CIA-RDP96-00788R001700210016-5, liberado em 2003.
+13. Hebb, D. O. (1949). *The Organization of Behavior*. Wiley. O link leva à reedição de 2005.
+14. Pascual-Leone, A., Nguyet, D., Cohen, L. G., Brasil-Neto, J. P., Cammarota, A., Hallett, M. (1995). Modulation of muscle responses evoked by transcranial magnetic stimulation during the acquisition of new fine motor skills. *Journal of Neurophysiology*, 74(3), 1037–1045.
+15. Maguire, E. A. e outros (2000). Navigation-related structural change in the hippocampi of taxi drivers. *Proceedings of the National Academy of Sciences*, 97(8), 4398–4403.
+16. Draganski, B., Gaser, C., Busch, V., Schuierer, G., Bogdahn, U., May, A. (2004). Changes in grey matter induced by training. *Nature*, 427, 311–312.
+17. Hölzel, B. K. e outros (2011). Mindfulness practice leads to increases in regional brain gray matter density. *Psychiatry Research: Neuroimaging*, 191(1), 36–43.
+18. Kral, T. R. A. e outros (2022). Absence of structural brain changes from mindfulness-based stress reduction: two combined randomized controlled trials. *Science Advances*, 8(20), eabk3316.
+19. Driskell, J. E., Copper, C., Moran, A. (1994). Does mental practice enhance performance? *Journal of Applied Psychology*, 79(4), 481–492.
+20. Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., Wardle, J. (2010). How are habits formed: modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009.
 
 </details>
 
@@ -181,7 +198,7 @@ Não use dirigindo nem em situações que peçam atenção.
 
 **Feito com:** HTML, CSS e JavaScript puros, Three.js no 3D, Web Audio no som e Canvas nas ondas. Funciona no computador e no celular.
 
-**Créditos:** o cérebro da capa é um desenho modificado, feito sobre a superfície cortical média fsaverage5, do [FreeSurfer](https://surfer.nmr.mgh.harvard.edu/) (Fischl, Sereno e Dale, 1999, [doi:10.1006/nimg.1998.0396](https://doi.org/10.1006/nimg.1998.0396)), distribuída com o [nilearn](https://nilearn.github.io/). O cerebelo e o tronco foram desenhados à parte. [Termos de uso](docs/LICENCA-FREESURFER.txt).
+**Créditos:** o cérebro da capa é o do próprio programa, filmado em 3D. As linhas, as cores e a luz foram acrescentadas sobre a superfície cortical média fsaverage5, do [FreeSurfer](https://surfer.nmr.mgh.harvard.edu/) (Fischl, Sereno e Dale, 1999, [doi:10.1006/nimg.1998.0396](https://doi.org/10.1006/nimg.1998.0396)), distribuída com o [nilearn](https://nilearn.github.io/). [Termos de uso](docs/LICENCA-FREESURFER.txt).
 
 </details>
 
