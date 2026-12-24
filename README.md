@@ -101,7 +101,7 @@ Cada quadro separa o que é **física**, **modelo** ou **estudo**, o que é **im
 | Zenão | $P_n = \tfrac{1}{2}\left[1 - \cos^n(\pi/n)\right]$ | A conta do experimento de 1990, com 1 a 64 medições no mesmo tempo [11]. |
 | Soltar | $\sum F = 0 \Rightarrow v$ constante | Primeira lei de Newton. |
 | Neuroplasticidade | $\Delta w = \eta \cdot x \cdot y$ | Regra de Hebb na forma mais simples: $w$ é a força da ligação, $x$ e $y$ a atividade dos dois neurônios, $\eta$ o ritmo de aprendizado [13]. |
-| Hábito | $A(t) = a - b\,e^{-ct}$ | Forma usual de uma curva que sobe e se estabiliza. As duas do desenho são ilustrações: chegam a 95% do teto em 18 e em 254 dias [20]. |
+| Hábito | $A(t) = a - b \cdot e^{-ct}$ | Forma usual de uma curva que sobe e se estabiliza. As duas do desenho são ilustrações: chegam a 95% do teto em 18 e em 254 dias [20]. |
 | Áudio 8D | $g = 0{,}75 \pm 0{,}25 \cdot \text{sen}(2\pi t/8)$ | Volume de cada ouvido no giro deitado. |
 | Ressonância | $A = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + (\gamma\omega)^2}}$ | Oscilador forçado com atrito. Para o corpo, é um modelo simplificado. |
 | Luz | $I = P/4\pi r^2$ | Fonte que brilha igual para todos os lados. |
